@@ -1,0 +1,1 @@
+Bem-vindas, bem-vindes, bem vindos à Wiki do placar-do-uno 💛
